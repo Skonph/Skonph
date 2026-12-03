@@ -1,43 +1,37 @@
 # Hi, I'm Skon 👨‍💻
-### Enterprise AI Architect | AI Forward Deployed Engineer (FDE) | Autonomous Multi-Agent Systems
+### Enterprise AI Architect | AI Forward Deployed Engineer (FDE) | Senior Solutions & Pre-Sales Architect
 
-I design and deploy **production-grade Enterprise AI & RAG platforms**, **Autonomous Multi-Agent AI Systems**, and **Deterministic LLM Safety Guardrails** on AWS — bridging executive architecture blueprints, strict Thailand PDPA / data-residency controls, modular Terraform IaC, and hands-on container delivery.
+Customer-obsessed Senior Solutions Architect & Technical Pre-Sales Lead with **20+ years in Enterprise IT** (**MBA • AWS Solutions Architect Professional • AWS Security Specialty**), bridging executive AI architecture, strict Thailand/APAC regulatory compliance, FinOps economics, and hands-on Terraform/containerized delivery.
 
-- **Portfolio Focus:** Enterprise AI Security Gateways, Zero-Trust RAG (RBAC/ACL), Hybrid Cloud/Edge LLM Routing, AWS Landing Zones (`ap-southeast-7` Thailand & APAC)
+- **Focus Areas:** Enterprise AI Security Gateways, Zero-Trust RAG (RBAC/ACL), Thailand PDPA / CCA Compliance, Hybrid Cloud/Edge LLM Routing, FinOps & Token Optimization, Autonomous Multi-Agent Systems
 - **Contact:** `skonph@gmail.com`
 
 ---
 
-## Flagship AI FDE Reference Project: Enterprise AI Chatbot & RAG Governance Platform (AWS Thailand `ap-southeast-7`)
+## Flagship AI FDE Reference Projects (Side-by-Side)
 
-**Repository:** [Skonph/enterprise-ai-chatbot-aws-thailand](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand)
+| | 🛡️ Thai Enterprise AI Security, Compliance & FinOps Gateway | 🏗️ Enterprise AI Chatbot & Zero-Trust RAG Platform (AWS Thailand) |
+|---|---|---|
+| **Repository** | **[Skonph/thai-ai-gateway](https://github.com/Skonph/thai-ai-gateway)** *(Commercial / Apache-2.0)* | **[Skonph/enterprise-ai-chatbot-aws-thailand](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand)** *(AWS `ap-southeast-7` MVP / MIT)* |
+| **Core Problem Solved** | Uncontrolled GenAI PII exposure, Thai legal liability, shared API keys & token bloat | Regulated Thailand/APAC enterprise RAG with Zero-Trust ACL isolation & destroy-friendly AWS IaC |
+| **Data Privacy & Security** | Customizable per-entity PII engine (**Block / Full Mask / Partial Mask / Audit**) for Thai ID (mod-11), Mobile, Email, Card (Luhn) & Custom Regex | Thai PDPA DLP redaction across prompts & retrieved RAG chunks + pre-egress prompt-injection blocking |
+| **Thai Legal Compliance** | Bilingual **Computer Crime Act B.E. 2560** (Sec. 5–16, Sec. 15 RAG Takedowns, Sec. 26 SHA-256 90d–2y traffic logs) & **Criminal Code Sec. 112** | 100% Thailand data residency enforcement via local Thai/English ONNX embeddings inside ECS Fargate (`ap-southeast-7`) |
+| **Identity, FinOps & Routing** | Virtual Key brokering (`tgw_live_...`), per-User & per-OU RPM/Token/USD quotas (`429`), real-time **USD & THB** chargeback + CSV export | Mock Entra ID JWT persona switcher → Amazon OpenSearch `bool.filter` ACLs + Hybrid **Bedrock TH / Cloudflare Workers AI** routing |
+| **Token Optimization** | **5-Stage Lossless Optimizer:** ACL-scoped semantic cache, JSON minification, RAG dedup, history compression & Bedrock prompt-cache hints | Cost-optimized destroy-friendly AWS architecture (`t3.small.search` + Fargate, **\$0/day** when torn down) |
+| **Production & Verification Pack** | 5-Tab Admin Console, Docker & K8s HPA (`2–12` replicas), [Admin Guide](https://github.com/Skonph/thai-ai-gateway/blob/main/docs/Thai-AI-Gateway-Admin-Guide.html), [20-Case UAT Workbook (.xlsx)](https://github.com/Skonph/thai-ai-gateway/blob/main/docs/Thai-AI-Gateway-Test-Procedure.xlsx), 15 Automated Tests | 5 Modular Terraform Modules (77 AWS resources), [Draw.io Blueprints](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand/tree/main/docs), [18-Case UAT Workbook (.xlsx)](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand/blob/main/docs/Enterprise-AI-Chatbot-MVP-Test-Procedure.xlsx), [Admin Runbook](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand/blob/main/docs/Admin-Operational-Runbook.html) |
 
-A complete **Executive Architecture Blueprint + Destroy-Friendly Terraform MVP** solving real enterprise adoption blockers in regulated APAC environments:
-
+### End-to-End AWS Thailand (`ap-southeast-7`) Enterprise Reference Blueprint
 ![End-to-End Enterprise AI Architecture](https://raw.githubusercontent.com/Skonph/enterprise-ai-chatbot-aws-thailand/main/docs/tab1_end_to_end_architecture.png)
-
-### What This Project Proves (AI FDE & Enterprise Architecture)
-- **End-to-End Customer Delivery:** Goes from editable 2-tab executive blueprints ([Draw.io](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand/blob/main/docs/enterprise-ai-chatbot-architecture.drawio)) to 5 modular Terraform modules, 3 containerized FastAPI microservices on ECS Fargate, an 18-case Excel UAT workbook, and an interactive HTML Admin Operational Runbook.
-- **Zero-Trust RBAC + Database-Level RAG Isolation:** Entra ID JWT claims enforce Amazon OpenSearch `bool.filter` ACLs (`hr-confidential`, `engineering`, `all-employees`) *before* retrieval context ever reaches an LLM.
-- **Thailand PDPA Data Sovereignty & Context DLP:** Runs local Thai + English ONNX embeddings (`paraphrase-multilingual-MiniLM-L12-v2`) inside `ap-southeast-7` (since Titan Embeddings is unavailable natively in `ap-southeast-7`), validates 13-digit Thai National IDs via mod-11 checksum, masks PII/secrets in both prompts and retrieved RAG context, and blocks prompt injections pre-egress.
-- **Hybrid Cost vs. Residency Routing:** Pins confidential/PII workloads to **Amazon Bedrock (`ap-southeast-7`)** while safely offloading verified PII-free traffic to **Cloudflare Workers AI**.
-
-### Core Stack
-`Terraform` • `Amazon Bedrock (ap-southeast-7)` • `Amazon OpenSearch Service (k-NN + BM25)` • `Amazon ECS (Fargate)` • `FastAPI` • `ONNX / FastEmbed` • `Cloudflare Workers AI` • `AWS KMS / Secrets Manager / S3 / SQS / DynamoDB`
-
-> **Direct Artifacts:**  
-> [End-to-End & VPC Blueprints](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand/tree/main/docs) • [Terraform Modules (5 Modules)](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand/tree/main/infra/terraform) • [18-Case Test Workbook (.xlsx)](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand/blob/main/docs/Enterprise-AI-Chatbot-MVP-Test-Procedure.xlsx) • [Admin Operational Runbook (.html)](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand/blob/main/docs/Admin-Operational-Runbook.html)
 
 ---
 
 ### 🧠 Core Competencies & Specializations
 
-* **Enterprise AI & RAG Governance:** Zero-Trust OpenSearch ACL filtering, Thailand PDPA DLP masking, pre-egress prompt-injection guardrails, and hybrid Bedrock + edge LLM policy routing.
-* **Agentic AI Architecture:** Multi-agent supervisor-worker coordination, context engineering, tool-calling interfaces, and structured Pydantic schema validation.
-* **Deterministic Guardrails on Non-Deterministic AI:** Multi-stage pre-flight combination locks and invariant validation protecting against LLM hallucinations.
-* **Autonomous Self-Healing:** Event-driven reconciliation loops, automated drift detection, orphaned process termination, and SQLite WAL IPC buses.
-* **Production Reliability & Verification:** Automated pre-flight smoke testing suites, end-to-end telemetry, real-time alerting, and UAT verification workbooks.
-* **Cloud & DevSecOps:** Terraform IaC, AWS ECS Fargate, Amazon Bedrock, OpenSearch, Linux daemon orchestration (`systemd`/`cron`), Docker, Kubernetes, and CI/CD pipelines.
+* **AI Security & Regulatory Compliance:** Customizable PII/PDPA engines, Thailand Computer Crime Act B.E. 2560 (Sec. 5–16, Sec. 15 takedowns, Sec. 26 immutable logs), Criminal Code Sec. 112 guardrails, and pre-egress injection defense.
+* **Zero-Trust Enterprise RAG & Hybrid LLM Routing:** Entra ID RBAC → database-level OpenSearch ACLs (`bool.filter`), in-region multilingual ONNX embeddings, and hybrid Bedrock (`ap-southeast-7`) + edge policy routing.
+* **AI FinOps & Token Engineering:** Virtual key brokering, User/OU budget & RPM governance, ACL-isolated semantic caching, lossless JSON/RAG compression, and USD/THB cost attribution.
+* **Agentic AI & Autonomous Self-Healing:** Multi-agent supervisor-worker coordination, deterministic pre-flight guardrails, event-driven reconciliation loops, and SQLite WAL IPC buses.
+* **Cloud Architecture & Production Delivery:** Terraform IaC, AWS ECS Fargate, Amazon Bedrock, OpenSearch Service, Kubernetes HPA, Docker, CI/CD, UAT verification workbooks, and executive stakeholder alignment.
 
 ---
 
