@@ -1,7 +1,7 @@
 # Hi, I'm Skon 👨‍💻
 ### Forward Deployed Engineer | Python, TypeScript, AWS, LLMs & AI Agents
 
-[![Thai AI Gateway CI](https://github.com/Skonph/thai-ai-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/Skonph/thai-ai-gateway/actions/workflows/ci.yml) [![EnterpriseChat Security Audit CI](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand/actions/workflows/ci-security-audit.yml/badge.svg)](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand/actions/workflows/ci-security-audit.yml) [![Social-Commerce AI Agent CI](https://github.com/Skonph/social-commerce-ai-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Skonph/social-commerce-ai-agent/actions/workflows/ci.yml)
+[![Thai AI Gateway CI](https://github.com/Skonph/thai-ai-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/Skonph/thai-ai-gateway/actions/workflows/ci.yml) [![Thai AI Gateway Personal CI](https://github.com/Skonph/thai-ai-gateway-personal/actions/workflows/ci.yml/badge.svg)](https://github.com/Skonph/thai-ai-gateway-personal/actions/workflows/ci.yml) [![EnterpriseChat Security Audit CI](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand/actions/workflows/ci-security-audit.yml/badge.svg)](https://github.com/Skonph/enterprise-ai-chatbot-aws-thailand/actions/workflows/ci-security-audit.yml) [![Social-Commerce AI Agent CI](https://github.com/Skonph/social-commerce-ai-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Skonph/social-commerce-ai-agent/actions/workflows/ci.yml)
 
 Forward Deployed Engineer & Enterprise AI Architect with **20+ years in Enterprise IT** (**MBA • AWS Solutions Architect Professional • AWS Security Specialty**), taking enterprise AI from Shadow IT pilots to secure, compliant production systems across Thailand & APAC.
 
@@ -30,6 +30,9 @@ flowchart LR
     APP["Skonph/social-commerce-ai-agent<br/>Next.js 15 + TypeScript • FastAPI • LangGraph HITL • OTel / Langfuse"] -->|Live PDPA Masking • THB Caps • CCA Sec. 26| GW["Skonph/thai-ai-gateway v1.5.1<br/>Security Control Plane • Role-Gated Ingest • Feedback Metrics • 100-Case Eval Gate"]
     GW -->|Residency-Safe LLM Routing & Governance| INFRA["Skonph/enterprise-ai-chatbot-aws-thailand<br/>AWS ap-southeast-7 Multi-AZ ECS Fargate • Bedrock • OpenSearch ACLs • KMS & S3 WORM"]
 ```
+
+### Personal Edition (Individual PC Workstation)
+- **[Skonph/thai-ai-gateway-personal](https://github.com/Skonph/thai-ai-gateway-personal)** (`v1.0.0`, *Apache-2.0*) — Lightweight standalone wrapper over pinned `thai-ai-gateway:1.5.1` + `policy-v1.0.0` designed for non-technical individual PC users: bilingual (EN/TH) readable policy transparency cards, governed local-path & SSRF-hardened web-URL RAG crawlers, pre-wired Open WebUI (`:3000`), hybrid LLM routing (**Local Ollama**, **Tencent Cloud TokenHub Singapore**, **OpenRouter**, **Cloudflare Workers AI**, **Amazon Bedrock**, and **True AI Hub Personal Safe Companion**), zero-PII developer feedback, and **AI-assisted zero-manual setup** (`AI_INSTALL_PROMPT.md`).
 
 ### End-to-End AWS Thailand (`ap-southeast-7`) Enterprise Reference Blueprint
 ![End-to-End Enterprise AI Architecture](https://raw.githubusercontent.com/Skonph/enterprise-ai-chatbot-aws-thailand/main/docs/tab1_end_to_end_architecture.png)
